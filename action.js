@@ -36,7 +36,7 @@
             courses: [
                 { id: 'c-1-1', code: 'GE4093100', name: 'Chủ nghĩa xã hội khoa học', credits: 2, weightGK: '50', weightCK: '', gradeGK: '', gradeCK: '' },
                 { id: 'c-1-2', code: 'IN412104', name: 'Lập trình hướng đối tượng', credits: 3, weightGK: '50', weightCK: '', gradeGK: '', gradeCK: '' },
-                { id: 'c-1-3', code: 'IN4126N04', name: 'Lý thuyết thông tin', credits: 3, weightGK: '50', weightCK: '', gradeGK: '', gradeCK: '' },
+                { id: 'c-1-3', code: 'IN4126N04', name: 'Lý thuyết thông tin', credits: 2, weightGK: '50', weightCK: '', gradeGK: '', gradeCK: '' },
                 { id: 'c-1-4', code: 'IN416810', name: 'Chuyên đề Luật CNTT, An ninh mạng, Sở hữu trí tuệ', credits: 1, weightGK: '50', weightCK: '', gradeGK: '', gradeCK: '' },
                 { id: 'c-1-5', code: 'IN460102', name: 'Kiến trúc máy tính và Hệ điều hành', credits: 3, weightGK: '50', weightCK: '', gradeGK: '', gradeCK: '' },
             ]
