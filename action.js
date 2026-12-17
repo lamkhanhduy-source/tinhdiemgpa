@@ -8,7 +8,7 @@
             id: 'sem-1',
             name: 'Học kỳ 1 - Năm học 2025 - 2026',
             courses: [
-                { id: 'c-1-1', code: 'GE403987', name: 'Pháp luật Việt Nam đại cương', credits: 2, weightGK: '50', weightCK: '', gradeGK: '', gradeCK: '' },
+                { id: 'c-1-1', code: 'GE403987', name: 'Pháp luật Việt Nam đại cương', credits: 2, weightGK: '40', weightCK: '', gradeGK: '', gradeCK: '' },
                 { id: 'c-1-2', code: 'GE409181', name: 'Triết học Mác - Lênin', credits: 3, weightGK: '50', weightCK: '', gradeGK: '', gradeCK: '' },
                 { id: 'c-1-3', code: 'IN4012N02', name: 'Lập trình căn bản', credits: 3, weightGK: '50', weightCK: '', gradeGK: '', gradeCK: '' },
                 { id: 'c-1-4', code: 'IN401702', name: 'Toán rời rạc', credits: 3, weightGK: '50', weightCK: '', gradeGK: '', gradeCK: '' },
